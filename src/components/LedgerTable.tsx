@@ -160,17 +160,18 @@ export function LedgerTable({
       {/* Toolbar */}
       <div className="panel flex flex-wrap items-center justify-between gap-2.5 p-3">
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative">
+          <div className="input-icon-group w-56 sm:w-64">
             <Search
-              className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2"
+              className="h-3.5 w-3.5 shrink-0"
               style={{ color: 'var(--ink-subtle)' }}
+              aria-hidden="true"
             />
             <input
               type="search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search merchant, memo, date..."
-              className="input-ctrl w-56 pl-8 sm:w-64"
+              className="input-icon-field"
               aria-label="Search transactions"
             />
           </div>

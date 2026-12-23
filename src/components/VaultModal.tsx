@@ -225,15 +225,19 @@ export function VaultModal({
             </p>
             <label className="block space-y-1 text-xs">
               <span style={{ color: 'var(--ink-subtle)' }}>Passphrase</span>
-              <div className="relative">
-                <KeyRound className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2" style={{ color: 'var(--ink-subtle)' }} />
+              <div className="input-icon-group w-full">
+                <KeyRound
+                  className="h-3.5 w-3.5 shrink-0"
+                  style={{ color: 'var(--ink-subtle)' }}
+                  aria-hidden="true"
+                />
                 <input
                   type="password"
                   required
                   value={passphrase}
                   onChange={(e) => setPassphrase(e.target.value)}
                   placeholder="Enter strong passphrase"
-                  className="input-ctrl w-full pl-8"
+                  className="input-icon-field"
                 />
               </div>
             </label>
